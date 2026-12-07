@@ -123,16 +123,16 @@ a {
   line-height: 0;
 }
 
-.photo-tile img {
+/* .photo-tile img {
   display: block;
   width: 100%;
   height: auto;
-  transition: opacity 180ms ease;
+  transition: opacity 180ms ease; */
 }
 
-.photo-tile:hover img {
+/* .photo-tile:hover img {
   opacity: 0.88;
-}
+} */
 
 .gallery-message {
   display: grid;

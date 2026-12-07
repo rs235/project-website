@@ -1,4 +1,4 @@
-FROM node:26-bookworm-slim
+FROM node:26-trixie-slim
 
 ENV NODE_ENV=production \
     PORT=3000 \
