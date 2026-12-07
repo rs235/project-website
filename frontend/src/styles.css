@@ -123,16 +123,11 @@ a {
   line-height: 0;
 }
 
-/* .photo-tile img {
+.photo-tile img {
   display: block;
   width: 100%;
   height: auto;
-  transition: opacity 180ms ease; */
 }
-
-/* .photo-tile:hover img {
-  opacity: 0.88;
-} */
 
 .gallery-message {
   display: grid;
@@ -333,7 +328,6 @@ a {
     font-size: 15px;
   }
 
-  /* Let the image use the full viewport width; navigation may overlap it. */
   .viewer-image-frame {
     padding-inline: 0;
   }
