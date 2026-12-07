@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import Gallery from './Gallery.jsx';
 import About from './About.jsx';
 
-const SITE_NAME = 'RAFAŁ S';
+const SITE_NAME = 'Rafał S';
 
 export default function App() {
   const [page, setPage] = useState(window.location.pathname === '/about' ? 'about' : 'photos');
@@ -10,7 +10,7 @@ export default function App() {
   const galleryScrollY = useRef(0);
 
   useEffect(() => {
-    document.title = `${SITE_NAME} — ${page === 'about' ? 'About' : 'Photography'}`;
+    document.title = `${SITE_NAME} - ${page === 'about' ? 'About' : 'Photos'}`;
   }, [page]);
 
   const changePage = useCallback((nextPage) => {
